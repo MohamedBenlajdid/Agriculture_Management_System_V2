@@ -1,0 +1,248 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AttendenceCreation\frmAttendence.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AttendenceCreation\frmAttendenceFinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CropCreation\frmCrop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CropCreation\frmCropFinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CustomControles\cbCountries.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="CustomControles\cbLookup.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="CustomControles\cbRoles.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="CustomerCreation\frmCustomer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CustomerCreation\frmCustomerFinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FarmCreation\frmFarm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FarmCreation\frmFarmFinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FarmManagement\frmFarmManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="HarvestCreation\frmHarvest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="HarvestCreation\frmHarvestFinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="InvoiceCreation\frmInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="InvoiceCreation\frmInvoiceFinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoginForm\frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm\frmMainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ParcelCreation\frmParcel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ParcelCreation\frmParcelFinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PlantingCreation\frmPlanting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PlantingCreation\frmPlantingFinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ProductCreation\frmProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ProductCreation\frmProductFinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SalesOrderCreation\frmSalesOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SalesOrderCreation\frmSalesOrderFinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SalesOrderItemCreation\frmSalesOrderItem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SalesOrderItemCreation\frmSalesOrderItemFinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="StationsManagement\frmStationManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="StockCreation\frmStock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="StockCreation\frmStockFinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="StockMovementCreation\frmStockMovement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="StockMovementCreation\frmStockMovementFinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TaskAssignmentCreation\frmTaskAssignment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TaskCreation\frmTask.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TaskCreation\frmTaskFinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TenantCreation\frmTenant.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TenantCreation\frmTenantFinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserAccountManagement\frmUserAccount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserAccountManagement\frmUserDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserControles\Attendences\ucAttendence.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Attendences\ucAttendenceDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Crops\ucCrop.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Crops\ucCropDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Customers\ucCustomer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Customers\ucCustomerDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Farms\ucFarm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Farms\ucFarmDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Harvests\ucHarvest.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Harvests\ucHarvestDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Invoices\ucInvoice.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Invoices\ucInvoiceDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Parcels\ucParcel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Parcels\ucParcelDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Persons\ucPerson.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Planting\ucPlanting.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Planting\ucPlantingDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Products\ucProduct.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Products\ucProductDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\SalesOrderItem\ucSalesOrderItem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\SalesOrderItem\ucSalesOrderItemDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\SalesOrder\ucSalesOrder.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\SalesOrder\ucSalesOrderDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\StockMovements\ucStockMovement.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\StockMovements\ucStockMovementDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Stocks\ucStock.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Stocks\ucStockDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\TaskAssignment\ucTaskAssignment.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Tasks\ucTask.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Tasks\ucTaskDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Tenants\ucTenant.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Tenants\ucTenantDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\UserRoleMng\ucUserDashboard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\UserRoleMng\ucUserRole.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Users\ucUser.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Users\ucUserDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Workers\ucWorker.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControles\Workers\ucWorkerDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="WorkerCreation\frmWorker.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="WorkerCreation\frmWorkerFinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

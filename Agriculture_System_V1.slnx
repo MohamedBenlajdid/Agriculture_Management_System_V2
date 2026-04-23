@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Agriculture_System_V1/Agriculture_System_V1.csproj" />
+  <Project Path="Agriculture_System_V1_BLL/Agriculture_System_V1_BLL.csproj" Id="f91be127-c682-462c-b1f7-089e480e020f" />
+  <Project Path="Agriculture_System_V1_DAL/Agriculture_System_V1_DAL.csproj" />
+</Solution>

@@ -1,0 +1,12 @@
+C:\Users\benm2\Desktop\VS_Projects\Agriculture_System_V1\Agriculture_System_V1_DAL\bin\Debug\net8.0\Agriculture_System_V1_DAL.deps.json
+C:\Users\benm2\Desktop\VS_Projects\Agriculture_System_V1\Agriculture_System_V1_DAL\bin\Debug\net8.0\Agriculture_System_V1_DAL.dll
+C:\Users\benm2\Desktop\VS_Projects\Agriculture_System_V1\Agriculture_System_V1_DAL\bin\Debug\net8.0\Agriculture_System_V1_DAL.pdb
+C:\Users\benm2\Desktop\VS_Projects\Agriculture_System_V1\Agriculture_System_V1_DAL\obj\Debug\net8.0\Agriculture_System_V1_DAL.csproj.AssemblyReference.cache
+C:\Users\benm2\Desktop\VS_Projects\Agriculture_System_V1\Agriculture_System_V1_DAL\obj\Debug\net8.0\Agriculture_System_V1_DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\benm2\Desktop\VS_Projects\Agriculture_System_V1\Agriculture_System_V1_DAL\obj\Debug\net8.0\Agriculture_System_V1_DAL.AssemblyInfoInputs.cache
+C:\Users\benm2\Desktop\VS_Projects\Agriculture_System_V1\Agriculture_System_V1_DAL\obj\Debug\net8.0\Agriculture_System_V1_DAL.AssemblyInfo.cs
+C:\Users\benm2\Desktop\VS_Projects\Agriculture_System_V1\Agriculture_System_V1_DAL\obj\Debug\net8.0\Agriculture_System_V1_DAL.csproj.CoreCompileInputs.cache
+C:\Users\benm2\Desktop\VS_Projects\Agriculture_System_V1\Agriculture_System_V1_DAL\obj\Debug\net8.0\Agriculture_System_V1_DAL.dll
+C:\Users\benm2\Desktop\VS_Projects\Agriculture_System_V1\Agriculture_System_V1_DAL\obj\Debug\net8.0\refint\Agriculture_System_V1_DAL.dll
+C:\Users\benm2\Desktop\VS_Projects\Agriculture_System_V1\Agriculture_System_V1_DAL\obj\Debug\net8.0\Agriculture_System_V1_DAL.pdb
+C:\Users\benm2\Desktop\VS_Projects\Agriculture_System_V1\Agriculture_System_V1_DAL\obj\Debug\net8.0\ref\Agriculture_System_V1_DAL.dll
